@@ -1,6 +1,59 @@
 {
   "schema_version": 1,
-  "updated_at": null,
+  "updated_at": "2026-11-02T22:50:42+00:00",
   "notice": "Pending review only. No crawler result is automatically published.",
-  "items": []
+  "items": [
+    {
+      "url": "https://www.cdc.gov/autism/",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "category": "Getting started",
+      "final_url": "https://www.cdc.gov/autism/",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Autism Spectrum Disorder (ASD) | CDC",
+      "check_status": "reachable",
+      "checked_at": "2026-11-02T22:50:42+00:00",
+      "status": "pending_review",
+      "human_review_required": true
+    },
+    {
+      "url": "https://autisticadvocacy.org/",
+      "publisher": "Autistic Self Advocacy Network",
+      "category": "Community",
+      "final_url": "https://autisticadvocacy.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Autistic Self Advocacy Network",
+      "check_status": "reachable",
+      "checked_at": "2026-11-02T22:50:42+00:00",
+      "status": "pending_review",
+      "human_review_required": true
+    },
+    {
+      "url": "https://www.parentcenterhub.org/",
+      "publisher": "Center for Parent Information and Resources",
+      "category": "Caregivers",
+      "final_url": "https://www.parentcenterhub.org/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Home - Center for Parent Information and Resources",
+      "check_status": "reachable",
+      "checked_at": "2026-11-02T22:50:42+00:00",
+      "status": "pending_review",
+      "human_review_required": true
+    },
+    {
+      "url": "https://medlineplus.gov/autismspectrumdisorder.html",
+      "publisher": "MedlinePlus",
+      "category": "Health information",
+      "final_url": "https://medlineplus.gov/autismspectrumdisorder.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "title": "Autism Spectrum Disorder: MedlinePlus",
+      "check_status": "reachable",
+      "checked_at": "2026-11-02T22:50:42+00:00",
+      "status": "pending_review",
+      "human_review_required": true
+    }
+  ]
 }
