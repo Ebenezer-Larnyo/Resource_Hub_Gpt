@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-24T01:45:58+00:00",
+  "updated_at": "2026-12-01T04:49:08+00:00",
   "notice": "Pending review only. No crawler result is automatically published.",
   "items": [
     {
@@ -12,7 +12,7 @@
       "content_type": "text/html",
       "title": "Autism Spectrum Disorder (ASD) | CDC",
       "check_status": "reachable",
-      "checked_at": "2026-11-24T01:45:58+00:00",
+      "checked_at": "2026-12-01T04:49:08+00:00",
       "status": "pending_review",
       "human_review_required": true
     },
@@ -25,7 +25,7 @@
       "content_type": "text/html; charset=UTF-8",
       "title": "Autistic Self Advocacy Network",
       "check_status": "reachable",
-      "checked_at": "2026-11-24T01:45:58+00:00",
+      "checked_at": "2026-12-01T04:49:08+00:00",
       "status": "pending_review",
       "human_review_required": true
     },
@@ -38,7 +38,7 @@
       "content_type": "text/html; charset=UTF-8",
       "title": "Home - Center for Parent Information and Resources",
       "check_status": "reachable",
-      "checked_at": "2026-11-24T01:45:58+00:00",
+      "checked_at": "2026-12-01T04:49:08+00:00",
       "status": "pending_review",
       "human_review_required": true
     },
@@ -51,7 +51,7 @@
       "content_type": "text/html",
       "title": "Autism Spectrum Disorder: MedlinePlus",
       "check_status": "reachable",
-      "checked_at": "2026-11-24T01:45:58+00:00",
+      "checked_at": "2026-12-01T04:49:08+00:00",
       "status": "pending_review",
       "human_review_required": true
     }
